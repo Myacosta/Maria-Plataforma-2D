@@ -11,6 +11,7 @@ public class PlayerMovement : MonoBehaviour
     public AudioClip somPulo;
 
     private Rigidbody2D rb;
+    private Animator anim;
     private Vector3 posInicial;
     private Vector3 escalaOriginal;
     private bool isGrounded = false;
@@ -19,6 +20,7 @@ public class PlayerMovement : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
         posInicial = transform.position;
         escalaOriginal = transform.localScale;
     }
@@ -31,12 +33,21 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocity = Vector2.zero;
             naEscada = false;
             rb.gravityScale = 1f;
+
+            if (anim != null)
+                anim.SetBool("Andando", false);
+
             return;
         }
 
         float moverX = Input.GetAxis("Horizontal");
         float moverY = Input.GetAxis("Vertical");
         float vel = velocidade;
+
+        if (anim != null)
+        {
+            anim.SetBool("Andando", Mathf.Abs(moverX) > 0.1f);
+        }
 
         if (Input.GetKey(KeyCode.LeftShift))
             vel = velocidadeCorrida;
