@@ -86,3 +86,21 @@ Os créditos específicos dos sprites e recursos sonoros serão complementados a
  Finalidade acadêmica
 
 Projeto desenvolvido para aplicar os conhecimentos de programação, design de níveis, interatividade, física 2D e desenvolvimento de jogos digitais, contribuindo para a construção de um portfólio profissional.
+
+
+ Imagens do jogo
+
+ Menu inicial
+![Menu inicial](cena%201%202D.png)
+
+Fase 1 - Fazendinha
+![Fazendinha](cena%202%202D.png)
+
+ Fase 2 - Deserto
+![Deserto](cena3%202D.png)
+
+ Fase 3 - Mundo dos Cogumelos
+![Cogumelos](cena%204%202D.png)
+
+ Tela de vitória
+![Vitória](cena%205%202D.png)
